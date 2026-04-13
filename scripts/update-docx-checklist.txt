@@ -1,0 +1,16 @@
+ITENS PARA VOCÊ COMPLETAR NO RELATÓRIO:
+1) Usuário do Docker Hub e link público da imagem.
+2) Nome/IP do cluster ou ambiente usado (minikube, k3d, cloud, etc.).
+3) Prints:
+   - docker image ls / docker push
+   - kubectl get pods -n trabalho-devops
+   - kubectl get svc -n trabalho-devops
+   - App aberta via NodePort
+   - Grafana com dashboard carregado
+   - Jenkins pipeline executada
+   - Stress test em execução
+   - Dashboard alterando durante o stress test
+4) URLs finais:
+   - Aplicação
+   - Grafana
+5) Exportar o DOCX final para PDF com o nome exigido no Moodle.

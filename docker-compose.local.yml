@@ -1,0 +1,27 @@
+services:
+  app:
+    build:
+      context: ./app
+    container_name: trabalho-devops-app-local
+    ports:
+      - "5000:5000"
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      APP_VERSION: "local-dev"
+    depends_on:
+      - redis
+    volumes:
+      - ./app:/app
+
+  redis:
+    image: redis:7-alpine
+    container_name: trabalho-devops-redis-local
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+volumes:
+  redis_data:

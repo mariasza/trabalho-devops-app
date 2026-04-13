@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+k8s/generated/*.yaml
+!k8s/generated/.gitkeep
+.image
